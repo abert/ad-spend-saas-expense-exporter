@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Ad-Spend &amp; SaaS Expense Exporter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="./">Ad-Spend &amp; SaaS Expense Exporter</a>
+      <nav aria-label="Primary">
+        <a href="./">Overview</a>
+        <a href="privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+    </header>
+
+    <main class="card">
+      <span class="badge">Privacy Policy</span>
+      <h1>Privacy Policy — Ad-Spend &amp; SaaS Expense Exporter</h1>
+      <p class="meta">
+        <strong>Effective Date:</strong> December 26, 2026 &nbsp;&middot;&nbsp;
+        <strong>Contact:</strong> <a href="mailto:support@xlxbert.com">support@xlxbert.com</a>
+      </p>
+
+      <p>
+        Ad-Spend &amp; SaaS Expense Exporter (&ldquo;the Extension&rdquo;) is built as a
+        <strong>100% client-side, local-first browser utility</strong>. Your ad-spend invoices, SaaS vendor receipts,
+        tax totals, and billing account details stay on your device and never touch our servers.
+      </p>
+
+      <h2>1. Zero Collection or External Transmission of Expense &amp; Billing Data</h2>
+      <p>When you use Ad-Spend &amp; SaaS Expense Exporter on Meta Ads, LinkedIn Campaign Manager, TikTok Ads, or Stripe Customer Billing Portals:</p>
+      <ul>
+        <li><strong>All processing occurs strictly inside your local Chrome browser.</strong> Table extraction, Multi-Tab Expense Basket deduplication, integer-cents tax reconciliation, CSV formatting (QuickBooks Online, Xero, and Expense Audit), and ZIP receipt packaging execute entirely on your device.</li>
+        <li><strong>Zero external servers:</strong> We do <strong>not</strong> operate a backend server that receives, logs, stores, inspects, or transmits your ad spend figures, vendor invoices, receipt PDFs, account names, dashboard HTML, or session cookies.</li>
+        <li><strong>No third-party analytics or trackers:</strong> The Extension contains no Google Analytics, telemetry scripts, ad trackers, or remote code.</li>
+      </ul>
+
+      <h2>2. Data Stored Locally in Your Browser</h2>
+      <p>The Extension uses Chrome&rsquo;s built-in storage APIs strictly to provide core functionality:</p>
+      <ul>
+        <li><code>chrome.storage.session</code>: Temporarily holds your Multi-Tab Expense Basket in volatile browser session memory while you scan across billing tabs prior to exporting. This session data is cleared when you click &ldquo;Clear Basket&rdquo; or when your browser session ends.</li>
+        <li><code>chrome.storage.local</code>: Stores lightweight local export preferences and local UTC <code>YYYY-MM</code> export counter metadata.</li>
+      </ul>
+      <p>This local data never leaves your device unless you explicitly initiate a file download to your own computer.</p>
+
+      <h2>3. Permissions Used &amp; Why</h2>
+      <p>The Extension requests only the minimum Chrome Manifest V3 permissions required for its single purpose:</p>
+      <ul>
+        <li><code>activeTab</code>: Accesses the currently active supported billing tab strictly on demand when you click &ldquo;Scan &amp; Add Tab.&rdquo;</li>
+        <li><code>storage</code>: Holds the volatile Multi-Tab Expense Basket (<code>chrome.storage.session</code>) and local preferences/counter metadata (<code>chrome.storage.local</code>).</li>
+        <li><code>downloads</code>: Saves generated QuickBooks CSV, Xero CSV, Expense Audit CSV, or Monthly Expense ZIP archives to your local Downloads folder when you click Export.</li>
+        <li><strong>Narrow Host Permissions</strong> (<code>business.facebook.com</code>, <code>adsmanager.facebook.com</code>, <code>www.linkedin.com/campaignmanager/*</code>, <code>ads.tiktok.com</code>, <code>billing.stripe.com</code>, <code>invoice.stripe.com</code>, <code>pay.stripe.com</code>): Strictly scoped to supported ad and SaaS billing portals only—LinkedIn access is restricted exclusively to <code>/campaignmanager/*</code> and never accesses feeds, profiles, or messages. No <code>&lt;all_urls&gt;</code> and no <code>cookies</code> permissions are requested.</li>
+      </ul>
+
+      <h2>4. Free Beta v1.0.0 — Zero Account or Payment Collection</h2>
+      <p>
+        During Free Beta v1.0.0, the Extension is 100% free with unlimited local exports. No account registration,
+        email address, credit card, or payment processor is active or collected inside the Extension. If optional paid
+        plans are introduced in a future version, this policy will be updated clearly prior to launch.
+      </p>
+
+      <h2>5. Chrome Web Store User Data Policy Compliance</h2>
+      <p>
+        The Extension&rsquo;s use and transfer of information received from Google APIs and browser tabs adheres strictly
+        to the <strong>Chrome Web Store User Data Policy</strong>, including the <strong>Limited Use</strong> requirements:
+      </p>
+      <ul>
+        <li>We do <strong>not</strong> sell, rent, or transfer user data to third parties.</li>
+        <li>We do <strong>not</strong> use user data for advertising, profiling, creditworthiness, or lending determinations.</li>
+        <li>We do <strong>not</strong> read or collect browsing history outside the explicitly supported billing domains when triggered by the user.</li>
+      </ul>
+
+      <h2>6. Data Retention &amp; Deletion</h2>
+      <p>
+        Because all basket state and exported files live locally on your device, you can clear all Extension storage at
+        any time by clicking &ldquo;Clear Basket,&rdquo; clearing Extension site data in Chrome, or uninstalling the
+        Extension from <code>chrome://extensions</code>.
+      </p>
+
+      <h2>7. Changes to This Policy</h2>
+      <p>
+        If we update this Privacy Policy, we will post the revised version at this URL and update the Effective Date above.
+      </p>
+
+      <h2>8. Contact</h2>
+      <p>
+        Questions, security reports, or privacy requests? Contact us at
+        <a href="mailto:support@xlxbert.com">support@xlxbert.com</a>.
+      </p>
+    </main>
+
+    <footer>
+      <a href="./">Overview</a> &middot; <a href="terms.html">Terms of Service</a> &middot; Contact: <a href="mailto:support@xlxbert.com">support@xlxbert.com</a>
+    </footer>
+  </div>
+</body>
+</html>
